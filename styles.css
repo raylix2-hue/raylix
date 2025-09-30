@@ -1,0 +1,389 @@
+        body {
+            /* Fixe le problème de défilement horizontal */ 
+            font-family: 'Inter', sans-serif; /* Utilisé la police Inter définie en HTML */
+            margin: 0;
+            padding: 0;
+            background: #121212; /* fond sombre */
+            color: white; /* Couleur de texte par défaut */
+            overflow-x: hidden; /* Prévient le défilement horizontal */
+            scroll-behavior: smooth; /* Pour un défilement fluide */
+            
+        }
+         .wave-container {
+            position: fixed;
+            width: 100%;
+            line-height:1000  ; /* Évite un espace indésirable sous l'SVG */
+           
+        }
+
+        /* L'élément SVG doit prendre 100% de la largeur du parent */
+        .wave-container svg {
+
+            width: 150%;
+            height: 300px; /* Hauteur de la vague (modifiable) */
+            min-width: 100%; 
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.147); /* effet verre */
+            backdrop-filter: blur(30px) saturate(1.2);
+            -webkit-backdrop-filter: blur(30px) saturate(1.2); /* Safari */
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            width: 50%;
+            margin: auto;
+            display: flex;
+            justify-content: space-around;  
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+            transition: background 0.3s, box-shadow 0.3s;
+            margin-top: 20px;
+        }
+
+        /* petit effet "liquid highlight" */
+        header::before {
+            content: "";
+            position: absolute;
+            top: -30%;
+            left: -20%;
+            width: 60%;
+            height: 150%;
+            
+            filter: blur(25px);
+            transform: rotate(-20deg);
+            pointer-events: none;
+        }
+
+        header button {
+            background-color: transparent;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 10px 15px;
+            transition: background-color 0.3s, transform 0.3s;
+            border-radius: 100px;
+            font-size: 25px;
+            font-weight: bold;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        header button:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: scale(1.08);
+        }
+
+        .bloc {
+            display: flex;
+            justify-content: space-between;
+            margin: 0 100px; /* marge gauche et droite */
+        }
+
+        .texte1, .texte2 {
+            color: white;
+            font-size: 22px;
+            width: 500px;
+            height: 260px;
+            line-height: 1.6;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px) saturate(1.2);
+            -webkit-backdrop-filter: blur(12px) saturate(1.2);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            transition: background 0.3s, box-shadow 0.3s;
+            margin-top: 200px;
+            text-align: center;
+            padding: 20px;  
+            border-radius: 20px;
+        }
+
+        /* AJOUTS pour flotter les blocs de texte */
+        .texte1 {
+            float: left;
+            margin-left: 150px;
+        }
+        .texte2 {
+            float: right;
+            margin-right: 150px;
+        }
+        .texte1:hover, .texte2:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: scale(1.05);
+        }
+
+        /* Styles pour la nouvelle section de carte Fortnite */
+
+        .fortnite-showcase-wrapper {
+            /* Nouveau wrapper pour centrer la section horizontalement */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            /* Utilisation de margin-top pour séparer du contenu précédent */
+            margin: 60px 0; 
+            margin-top: 500px;
+            transform: scale(1.08);
+            margin-top: 610px;
+        }
+        
+        .container {
+            display: flex;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            width: 90%;
+            max-width: 1100px;
+        }
+
+        .left {
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .left h1 {
+            font-size: 2rem;
+            margin: 0 0 10px;
+            font-weight: bold;
+        }
+
+        .left p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+            color: #ccc;
+        }
+
+        .btn {
+            background: #ffde59;
+            color: black;
+            font-weight: bold;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 15px;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .code {
+            font-size: 1.1rem;
+            background: rgba(255,255,255,0.1);
+            padding: 10px 15px;
+            border-radius: 8px;
+            display: inline-block;
+            font-family: monospace; /* Ajout pour une meilleure lisibilité du code */
+        }
+
+        .right {
+            flex: 1;
+            min-height: 300px;
+        }
+
+        .right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Règle de média pour la réactivité mobile */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column; /* Empile les éléments verticalement sur les petits écrans */
+                width: 100%;
+                height: auto;
+                max-width: 500px;
+            }
+            .left {
+                padding: 20px;
+                text-align: center;
+            }
+            .left h1 {
+                font-size: 1.5rem;
+            }
+            .code {
+                font-size: 1rem;
+            }
+            .right {
+                min-height: 200px;
+            }
+            /* S'assurer que le header est aussi visible sur mobile */
+            header {
+                width: 90%;
+            }
+            .texte1, .texte2 {
+                float: none;
+                margin: 20px auto;
+            }
+            .bloc {
+                flex-direction: column;
+                margin: 0 20px;
+            }
+        }
+        /* Style pour la section principale du contenu */
+        .content-section {
+            min-height: 80vh; /* Assure que le contenu prend assez de place */
+            padding-top: 8rem;
+        }
+        /* Configuration de l'icône YouTube (SVG) pour l'adapter */
+        .youtube-logo {
+            width: 4rem; /* Taille de l'icône */
+            height: 4rem;
+            margin: 0 auto 1.5rem; /* Centrer et espacer du titre */
+            fill: #FF0000; /* Couleur rouge vif de YouTube */
+        }
+        /* Style du bouton d'appel à l'action */
+        .action-button {
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+        .action-button:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: white;
+        }
+        
+        /* Configuration du dégradé de la vague */
+        /* Configuration du dégradé de la vague */
+        /* Configuration du conteneur de la vague */
+        .wave-container {
+            position: relative;
+            width: 120%;
+            line-height: 0; /* Évite un espace indésirable sous l'SVG */
+        
+        }
+
+        /* L'élément SVG doit prendre 100% de la largeur du parent */
+        .wave-container svg {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: 300px; /* Hauteur de la vague (modifiable) */
+            min-width: 100%; 
+        }
+        .contacte-moi {
+            text-align: center;
+            
+            font-size: 35px;
+            margin-top: 0px;
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+            font-family: 'Arial', sans-serif;
+
+        }
+        .contact-section {
+            background-color: white; /* blanc après la vague */
+            padding: 50px;
+            text-align: center;
+            width: 120%;
+        }
+        .email, .name {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            width: 300px;
+            border: 1px solid #000000;
+            border-radius: 5px;
+            font-size: 16px;
+            color: black;
+        }
+        .contact-section button {
+            background-color: #ffde59;
+            color: black;
+            font-weight: bold;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            transition: transform 0.2s;
+            font-size: 20px;
+            border: 1px solid #000000;
+        }
+        .contact-section button:hover {
+            transform: scale(1.05);
+        }
+        .contact-section textarea {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            width: 300px;
+            height: 100px;
+            border: 1px solid #000000;
+            border-radius: 5px;
+            font-size: 16px;
+            color: black;
+            resize: both; /* Permet de redimensionner verticalement */
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #121212;
+            color: white;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+        
+        .contacte{
+            background: rgba(255, 255, 255, 0.147); /* effet verre */
+            backdrop-filter: blur(30px) saturate(1.2);
+            -webkit-backdrop-filter: blur(30px) saturate(1.2); /* Safari */
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            color: black;
+            width: 450px;
+            height: 400px;
+           justify-content: center;
+            align-items: center;
+            display:block;
+            text-align:center;
+            margin: auto;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+            transition: background 0.3s, box-shadow 0.3s;
+            margin-top: 20px;
+            border: 1px solid #28272757;
+            margin-bottom: 70px;
+        }
+        .contacte:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: scale(1.05);
+        }
+
+        footer a {
+            color: #ffde59;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        footer{
+            border-radius: 15px;
+            margin-bottom: -55px;
+            width: 89%;
+            justify-content: center;
+            text-align: left;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 20px;
+        }

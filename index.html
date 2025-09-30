@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>raylix - Page Complète</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=star" />
+</head>
+<body>
+<header><button>home</button><button>fornite</button><button>réseaux</button><button>me contacter</button></header>
+<div class="block">
+<div class="texte1">👋 Salut, moi c’est Raylix. Je suis créateur de contenu sur YouTube 🎬. Sur ma chaîne, tu trouveras des shorts dynamiques, des vidéos divertissantes montées avec soin, et parfois du gaming 🎮. Et bien sûr, n’oublie pas : code raylix dans la boutique Fortnite ✨</div>
+<div class="texte2">Ma team e-sport recrute ! Si tu veux rejoindre nos duels sur ma map Enova 1v1, contacte-moi via la page “Me contacter” avec les informations que j’indique là-bas ⚡.Et bien sûr, soutiens-nous avec le code créateur raylix dans la boutique Fortnite ✨</div>
+</div>
+
+
+<div class="fortnite-showcase-wrapper">
+    <div class="container">
+      <!-- Partie gauche -->
+      <div class="left">
+        <h1>BUILDFIGHT 1V1 ENOVA</h1>
+        <p>1v1 bullfight avec des secrets<br>1v1 bullfight rapide</p>
+        <a href="com.epicgames.launcher://apps/fn%3A4fe75bbc5a674f4f9b356b5c90567da5%3AFortnite?action=launch&silent=true&arg=-IslandOverride%3D7000-1246-6433" class="btn">Jouer maintenant</a>
+        <div id="texteACopier" class="code"> 7000-1246-6433</div>
+      </div>
+
+      <!-- Partie droite -->
+      <div class="right">
+        <img src="https://cdn-0001.qstv.on.epicgames.com/nskjwlxlLQwaPWNZxn/image/landscape_comp.jpeg" alt="Fortnite Map">
+      </div>
+    </div>
+</div>
+
+
+
+<script>
+  const div = document.getElementById("texteACopier");
+
+  div.addEventListener("click", () => {
+    // Crée un textarea temporaire pour copier le texte
+    const textarea = document.createElement("textarea");
+    textarea.value = div.textContent;
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand("copy"); // Copie le texte
+    document.body.removeChild(textarea);
+    alert("Texte copié !"); // Message facultatif
+  });
+
+  tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#1a1a1a',
+                    },
+                }
+            }
+        }
+</script>
+
+ <main class="content-section flex flex-col items-center text-center px-4">
+        
+        <!-- Logo YouTube (SVG Inline) -->
+       <main class="content-section flex flex-col items-center text-center px-4">
+    
+    <!-- Logo YouTube (SVG Inline) - MAINTENANT CLICQUABLE -->
+    <a href="https://www.youtube.com/@Raylix_le-monteur" target="_blank" class="youtube-logo">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19.615 3.184c-3.613-.253-11.838-.253-15.45.0c-2.73.19-3.92 1.48-4.06 4.314c-.116 2.375-.116 7.314 0 9.688c.14 2.83 1.33 4.12 4.06 4.313c3.612.253 11.838.253 15.45 0c2.73-.19 3.92-1.48 4.06-4.313c.116-2.374.116-7.313 0-9.688c-.14-2.83-1.33-4.12-4.06-4.314Z"/>
+            <path fill="#1a1a1a" d="M9.545 15.545L15.939 12L9.545 8.455v7.09Z"/>
+        </svg>
+    </a>
+
+    <!-- Titre Raylix -->
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-wider uppercase mb-2">
+        Raylix
+    </h1>
+
+    <!-- Rôle / Sous-titre -->
+    <h2 class="text-xl sm:text-2xl font-light text-gray-300 mb-10 tracking-widest uppercase">
+        Influenceur
+    </h2>
+
+    <!-- Description -->
+    <p class="max-w-xl text-base sm:text-lg text-gray-400 mb-10">
+        Je crée des vidéos sur YouTube principalement sur MC mais je poste aussi des photos et des publications de ma vie sur Instagram et Twitter. Je peux faire des publicités pour votre projet contre une rémunération modeste.
+    </p>
+
+    <!-- Bouton d'action -->
+    <button class="action-button text-base font-medium uppercase tracking-wider hover:text-white">
+        Envoyer un mail
+    </button>
+</main>
+
+
+<!-- Section de la Vague (Wave Divider) -->
+<div class="wave-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <!-- Définition du dégradé (Blanc / Cyan très clair vers Blanc pur) -->
+        <defs>
+            <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: #e0f7fa; stop-opacity: 1000" />
+                <stop offset="0%" style="stop-color: white; stop-opacity: 1000" />
+            </linearGradient>
+        </defs>
+        <!-- Chemin de la vague. La couleur est définie par l'URL du dégradé -->
+        <path fill="url(#waveGradient)" fill-opacity="1" d="M0,288L48,272C96,256,192,224,288,208C384,192,480,192,576,218.7C672,245,768,309,864,309.3C960,309,1056,245,1152,197.3C1248,149,1344,117,1392,101.3L1440,85.3L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+    </svg>
+</div>
+
+<!-- Le contenu qui apparaîtrait sous la vague (ici, il est caché par l'arrière-plan sombre si vous l'ajoutez) -->
+
+    <!-- Le contenu de cette div sera visible "au-dessus" de la vague. -->
+</div>
+
+<section class="contact-section">
+
+<section class="contacte">
+
+    <h1 class="contacte-moi">Me contacter</h1>
+    <input type="email" class="email" id="email" placeholder="Votre email" class="input-field">
+    <input type="number" class="name" id="name" placeholder="numero de telephone" class="input-field">
+    <textarea id="message" class="message" placeholder="Votre message" class="textarea-field"  maxlength="250"></textarea>
+    <button type="submit" class="submit-button">Envoyer</button>
+
+</section>
+
+</section>
+<footer>
+    <p>&copy; 2025 Raylix. Tous droits réservés.</p>
+</footer>
+
+
+</body>
+</html>
