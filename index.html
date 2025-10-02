@@ -11,8 +11,8 @@
 <body>
 <header><button>home</button><button>fornite</button><button>réseaux</button><button>me contacter</button></header>
 <div class="block">
-<div class="texte1">👋 Salut, moi c’est Raylix. Je suis créateur de contenu sur YouTube 🎬. Sur ma chaîne, tu trouveras des shorts dynamiques, des vidéos divertissantes montées avec soin, et parfois du gaming 🎮. Et bien sûr, n’oublie pas : code raylix dans la boutique Fortnite ✨</div>
-<div class="texte2">Ma team e-sport recrute ! Si tu veux rejoindre nos duels sur ma map Enova 1v1, contacte-moi via la page “Me contacter” avec les informations que j’indique là-bas ⚡.Et bien sûr, soutiens-nous avec le code créateur raylix dans la boutique Fortnite ✨</div>
+<div class="texte1">Salut, moi c’est Raylix. Je suis créateur de contenu sur YouTube . Sur ma chaîne, tu trouveras des shorts dynamiques, des vidéos divertissantes montées avec soin, et parfois du gaming . Et bien sûr, n’oublie pas : code raylix dans la boutique Fortnite </div>
+<div class="texte2">Ma team e-sport recrute ! Si tu veux rejoindre nos duels sur ma map Enova 1v1, contacte-moi via la page “Me contacter” avec les informations que j’indique là-bas .Et bien sûr, soutiens-nous avec le code créateur raylix dans la boutique Fortnite </div>
 </div>
 
 
@@ -32,34 +32,7 @@
       </div>
     </div>
 </div>
-
-
-
-<script>
-  const div = document.getElementById("texteACopier");
-
-  div.addEventListener("click", () => {
-    // Crée un textarea temporaire pour copier le texte
-    const textarea = document.createElement("textarea");
-    textarea.value = div.textContent;
-    document.body.appendChild(textarea);
-    textarea.select();
-    document.execCommand("copy"); // Copie le texte
-    document.body.removeChild(textarea);
-    alert("Texte copié !"); // Message facultatif
-  });
-
-  tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'primary-dark': '#1a1a1a',
-                    },
-                }
-            }
-        }
-</script>
-
+  
  <main class="content-section flex flex-col items-center text-center px-4">
         
         <!-- Logo YouTube (SVG Inline) -->
@@ -102,7 +75,7 @@
         <defs>
             <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" style="stop-color: #e0f7fa; stop-opacity: 1000" />
-                <stop offset="0%" style="stop-color: white; stop-opacity: 1000" />
+                <stop offset="0%" style="stop-color:  rgb(167, 0, 0); stop-opacity: 1000" />
             </linearGradient>
         </defs>
         <!-- Chemin de la vague. La couleur est définie par l'URL du dégradé -->
@@ -130,8 +103,9 @@
 </section>
 <footer>
     <p>&copy; 2025 Raylix. Tous droits réservés.</p>
+    <p class="footer" >raylix <a href="#" > youtube</a></p>
 </footer>
 
-
+<script src="sciptes.js"></script>
 </body>
 </html>
